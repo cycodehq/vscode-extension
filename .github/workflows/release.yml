@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Run Cimon
-        uses: cycodelabs/cimon-action@1374f7193c5a4390740fa451feb05ce812955958 # v1.0.2
+        uses: cycodelabs/cimon-action@6411f3a242a872135b4cebd84c5c12097f222a3a # v1.0.7
         with:
           client-id: ${{ secrets.CIMON_CLIENT_ID }}
           secret: ${{ secrets.CIMON_SECRET }}
