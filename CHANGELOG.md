@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+## [v1.19.1]
+
+- Increase required CLI version to 3.28.3
 - Update extension icon to the new Cycode brand logo
 
 ## [v1.19.0]
