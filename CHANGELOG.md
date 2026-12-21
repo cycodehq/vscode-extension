@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [v1.19.2]
+
+- Increase required CLI version to 3.29.1
+
 ## [v1.19.1]
 
 - Increase required CLI version to 3.28.3
